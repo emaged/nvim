@@ -94,6 +94,10 @@ return {
         ["<Leader>pl"] = { ":Lazy reload ", desc = "Reload package" },
         -- CodeDiff command
         ["<Leader>gD"] = { "<cmd>CodeDiff<cr>", desc = "View CodeDiff diff" },
+        ["<Leader>gh"] = { "<cmd>CodeDiff history<cr>", desc = "Git history (repository)" },
+        ["<Leader>gH"] = { "<cmd>CodeDiff history %<cr>", desc = "Git history (current file)" },
+        ["<Leader>gi"] = { "<cmd>CodeDiff --staged<cr>", desc = "Git diff (staged)" },
+        ["<Leader>gf"] = { "<cmd>CodeDiff file HEAD<cr>", desc = "Git diff (current file)" },
         -- Dadbod UI open
         ["<Leader>D"] = { "<cmd>DBUI<cr>", desc = "Dadbod UI" },
 
@@ -126,6 +130,7 @@ return {
         ["<localleader>p"] = { desc = "Put charwise" },
       },
       x = {
+        ["<Leader>gH"] = { ":CodeDiff history<cr>", desc = "Git history (selected lines)" },
         -- groups
         ["<Leader>r"] = { desc = "󰜎 Run (SnipRun)" },
         ["<Leader>,"] = { desc = "󰗧 Multicursor" },
