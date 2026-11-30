@@ -42,15 +42,13 @@ local function save_condition(buf)
   if vim.bo[buf].buftype ~= "" then return false end
 
   -- 2. file path
-  local filepath = vim.fn.fnamemodify(vim.api.nvim_buf_get_name(buf), ":p")
+  local filepath = vim.api.nvim_buf_get_name(buf)
   if filepath == "" then return false end
-  filepath = vim.fs.normalize(filepath)
+  filepath = vim.fs.normalize(vim.fn.fnamemodify(filepath, ":p"))
 
   -- 3. inside allowed roots
   for _, root in ipairs(roots) do
-    local rel = vim.fs.relpath(root, filepath)
-    -- also check for ../ matches
-    if rel and not rel:match "^%.%." then return true end
+    if vim.fs.relpath(root, filepath) then return true end
   end
 
   return false
