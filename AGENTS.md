@@ -2,7 +2,7 @@
 
 ## Structure
 
-- This configuration uses AstroNvim ^6 and lazy.nvim.
+- This configuration uses AstroNvim ^7 and lazy.nvim.
 - `init.lua` bootstraps lazy.nvim and loads the configuration modules.
 - `lua/lazy_setup.lua` configures AstroNvim and imports community and plugin specs.
 - Use `lua/plugins/` for custom plugin specs and `lua/community.lua` for
