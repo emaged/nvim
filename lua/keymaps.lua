@@ -51,6 +51,11 @@ vim.keymap.set("n", "<A-b>", function()
   if err then vim.notify(err, vim.log.levels.ERROR) end
 end, { desc = "Open current file externally" })
 
+vim.keymap.set("n", "-", function()
+  if vim.wo.winfixbuf or (vim.bo.buftype ~= "" and vim.bo.filetype ~= "directory") then return "-" end
+  return "<Plug>(nvim-dir-up)"
+end, { expr = true, desc = "Open parent directory" })
+
 -- Select all with Leader + A
 vim.keymap.set("n", "<Leader>a", "ggVG", {
   silent = true,

@@ -50,6 +50,12 @@ vim.keymap.set({ "n", "x" }, "<Leader>sl", function()
   }
 end, { desc = "grug-far: Search using @/ register value or visual selection" })
 
+-- Keep directory listings out of the buffer bar after leaving them.
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "directory",
+  callback = function(args) vim.bo[args.buf].bufhidden = "delete" end,
+})
+
 -- wrap markdown files
 vim.api.nvim_create_autocmd("FileType", {
   pattern = "markdown",
