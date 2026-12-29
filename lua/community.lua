@@ -39,7 +39,7 @@ return {
   { import = "astrocommunity.pack.prettier" },
   { import = "astrocommunity.pack.sql" },
   { import = "astrocommunity.pack.markdown" },
-  { import = "astrocommunity.pack.toml" },
+  { import = "astrocommunity.pack.rust" },
 
   -- Tools
   { import = "astrocommunity.pack.full-dadbod" },

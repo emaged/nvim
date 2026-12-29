@@ -49,7 +49,6 @@ return {
         "css",
         "json",
         "yaml",
-        "rust",
 
         -- Extra languages you use
         "c",

@@ -35,7 +35,6 @@ return {
         "stylelint-language-server",
         "sqlls",
         -- "pyrefly",
-        "rust-analyzer",
 
         -- install formatters && linters
         "stylua",
